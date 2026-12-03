@@ -1,4 +1,4 @@
-ThisBuild / scalaVersion := "2.12.21"
+ThisBuild / scalaVersion := "2.13.18"
 
 lazy val `sbt-stylus` = project in file(".")
 
@@ -15,7 +15,7 @@ developers += Developer(
 
 addSbtJsEngine("1.4.0-M4")
 
-crossScalaVersions := Seq("2.12.21", "3.9.0")
+crossScalaVersions := Seq("2.13.18", "3.9.0")
 
 pluginCrossBuild / sbtVersion := {
   scalaBinaryVersion.value match {
